@@ -1,8 +1,8 @@
 # Privacy Policy
 
-**Effective date:** [EFFECTIVE DATE]
+**20 December,2026:** [20 December,2026]
 
-**Operator:** [LEGAL OPERATOR NAME] (the ChangeLens project team)
+**Operator:** [POWERPUFF BOYS] (the ChangeLens project team)
 
 This Privacy Policy explains how ChangeLens, an engineering change intelligence application built for the Atlassian ecosystem, handles information when you install or use the application or visit its policy website.
 
@@ -98,8 +98,8 @@ For data controlled by your employer or workspace administrator, contact that or
 
 ## 10. Intended audience and changes
 
-ChangeLens is intended for authorized engineering and organizational users and is not directed at children. We may update this policy when functionality or data handling changes. The revised effective date will identify the current version; additional notice will be provided where required by law.
+ChangeLens is intended for authorized engineering and organizational users and is not directed at children. We may update this policy when functionality or data handling changes. The revised 20 December,2026 will identify the current version; additional notice will be provided where required by law.
 
 ## 11. Contact and grievances
 
-Contact the ChangeLens operator at [PRIVACY CONTACT EMAIL] for privacy questions, data requests or grievances. Include the relevant workspace or installation reference where appropriate, but do not send credentials or confidential source code by email.
+Contact the ChangeLens operator at [divyamgupta812@gmail.com] for privacy questions, data requests or grievances. Include the relevant workspace or installation reference where appropriate, but do not send credentials or confidential source code by email.

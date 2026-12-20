@@ -8,9 +8,9 @@ These documents are project-specific drafts, not legal advice, and have not been
 
 Replace these placeholders in **both** Markdown files:
 
-- `[LEGAL OPERATOR NAME]` — the legal individual or organization responsible for ChangeLens.
-- `[PRIVACY CONTACT EMAIL]` — an actively monitored public contact address.
-- `[EFFECTIVE DATE]` — the date the final documents take effect.
+- `[POWERPUFF BOYS]` — the legal individual or organization responsible for ChangeLens.
+- `[divyamgupta812@gmail.com]` — an actively monitored public contact address.
+- `[20 December,2026]` — the date the final documents take effect.
 
 Then run `python render.py` (or `py render.py` on Windows). No Python packages are required. Verify that the HTML in public/ contains no unresolved placeholders.
 

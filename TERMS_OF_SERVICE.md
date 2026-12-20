@@ -1,8 +1,8 @@
 # Terms of Service
 
-**Effective date:** [EFFECTIVE DATE]
+**20 December,2026:** [20 December,2026]
 
-**Operator:** [LEGAL OPERATOR NAME] (the ChangeLens project team)
+**Operator:** [POWERPUFF BOYS] (the ChangeLens project team)
 
 These Terms of Service govern access to and use of ChangeLens, including its Jira application, connected engineering analysis, optional Bitbucket integration, Rovo assistant integration and related website.
 
@@ -96,6 +96,6 @@ These terms are subject to applicable law, including any mandatory protections a
 
 ## 12. Changes and contact
 
-We may revise these terms as the service evolves. We will update the effective date and provide additional notice or obtain agreement where required by law.
+We may revise these terms as the service evolves. We will update the 20 December,2026 and provide additional notice or obtain agreement where required by law.
 
-For questions about these terms, the service or a complaint, contact [PRIVACY CONTACT EMAIL].
+For questions about these terms, the service or a complaint, contact [divyamgupta812@gmail.com].
